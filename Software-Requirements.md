@@ -16,8 +16,12 @@ Guidance: Plants have an ideal zone for humidity.
 Guidance: The outside ambient temperature can be a useful data point.  
 
 ### Requirement R_5
-[The system shall measure moisture in the soil.]  
-Guidance: The moisture content in the soil is critical to plant growth. 
+[The system shall measure soil moisture content.]  
+Guidance: Soil moisture content is critical to plant growth. 
+
+### Requirement R_6  
+[The system shall measure soil temperature.]  
+Guidance: Soil temperature is critical to plant growth.
 
 
 # System Outputs
