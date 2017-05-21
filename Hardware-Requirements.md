@@ -2,5 +2,17 @@
 
 ### Requirement HR_1
 [The system shall use the Arduino to interface to the system sensors.]  
-Rationale: Fulfills requirement [SR_3](https://github.com/sethpeasley/garden-party/wiki/Software-Requirements/#requirement-sr_3)  
-Guidance: Arduino is a well understood and widely available micro-controller system. 
+Rationale: Arduino is a well understood and widely available micro-controller system.
+Guidance: More than one Arduino may be required.  
+
+### Requirement HR_2  
+[The system shall use an single board computer to collect system results.]  
+Rationale: A separate single board computer can better log and format (for display) the results gathered by the system sensors.  
+Guidance: Examples of possible systems are the Beaglebone or the Raspberry Pi.  
+
+### Requirement HR_3  
+[The system shall include an external power supply.]  
+Rationale: The system requires power, and a external power supply can be rated to supply the necessary current.  
+
+### Requirement HR_4  
+[The system shall use at least one thermocouple.]  
