@@ -16,3 +16,13 @@ Rationale: The system requires power, and a external power supply can be rated t
 
 ### Requirement HR_4  
 [The system shall use at least one thermocouple.]  
+Rationale: This project will use diverse sensors to demonstrate various techniques.
+
+### Requirement HR_5
+[The system shall use at least one resistance temperature detector (RTD).]  
+Rationale: This project will use diverse sensors to demonstrate various techniques.  
+
+### Requirement HR_6
+[The system shall use signal amplifiers as required by signal type.]  
+Rationale: Some sensors (such as thermocouples) can respond better with signal amplification and shaping.  
+
