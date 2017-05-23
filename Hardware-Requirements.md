@@ -26,3 +26,10 @@ Rationale: This project will use diverse sensors to demonstrate various techniqu
 [The system shall use signal amplifiers as required by signal type.]  
 Rationale: Some sensors (such as thermocouples) can respond better with signal amplification and shaping.  
 
+### Requirement HR_7  
+[The system shall use at least one humidity detector.]  
+Rationale: Humidity is an important parameter for plant growth.  
+
+### Requirement HR_8  
+[The system shall use at least one soil moisture detector.]  
+Rationale: Soil moisture level is an important parameter for plant growth.  
