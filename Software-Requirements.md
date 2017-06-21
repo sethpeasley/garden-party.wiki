@@ -6,7 +6,7 @@ Rationale: Proper air temperature is important to plant health.
 
 ### Requirement SR_2  
 [The system shall measure the ambient air temperature outside the growing chamber.]  
-Rationale: The outside ambient temperature can be a useful data point.  
+Rationale: The outside ambient temperature is a useful data point.  
 
 ### Requirement SR_3  
 [The system shall measure the ambient air humidity inside the growing chamber.]  
